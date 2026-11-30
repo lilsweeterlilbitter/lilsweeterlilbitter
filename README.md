@@ -31,29 +31,35 @@ $\color{#AED5F6}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝}}$
   <tr>
     <td align="center">
  <img src="https://i.ibb.co/Rp533tjM/Untitled100-20261130182145.png" width="200">
-
   </td>
-
-  <td align="center">
-  <a href="rules.md">
-    <img src="https://img.shields.io/badge/%20%E2%9D%9B%20𝗱𝗻𝗶 / 𝗯𝘆𝗳%20%F0%93%88%92%20-813740?style=flat&labelColor=813740" alt="rules">
-  </a> <br>
-<br>
-<a href="https://rentry.co/pt_rules">
-    <img src="https://img.shields.io/badge/%20%E2%9D%9B%20𝗽𝗼𝗻𝘆𝘁𝗼𝘄𝗻%20%F0%93%88%92%20-C4BEB4?style=flat&labelColor=C4BEB4" alt="ponytown">
-</a> <br>
-<br>
-<a href="scrapbook.md">
-    <img src="https://img.shields.io/badge/%20%E2%9D%9B%20𝗮𝗿𝗰𝗵𝗶𝘃𝗲%20%F0%93%88%92%20-813740?style=flat&labelColor=813740" alt="scrapbook">
-  </a> <br>
-<br>
-<a href="https://lilsweeterlilbitter.atabook.org/">
-    <img src="https://img.shields.io/badge/%20%E2%9D%9B%20新 ㅤ𝗯𝗼𝗼𝗸%20%F0%93%88%92%20-C4BEB4?style=flat&labelColor=C4BEB4" alt="atabook">
-</a> <br>
+<table align="center">
+      <td align="center">
+      <img src="https://i.ibb.co/kVQzshT0/Untitled99-20261130180251.png" width="90"><br>
+      <a href="rules.md">
+        <img src="https://img.shields.io/badge/%20%E2%9D%9B%20𝗱𝗻𝗶%20/%20𝗯𝘆𝗳%20%F0%93%88%92%20-813740?style=flat&labelColor=813740" alt="rules">
+      </a>
+    </td>
+    <td align="center">
+      <img src="https://i.ibb.co/cXkQxPx5/Untitled99-20261130180255.png" width="90"><br>
+      <a href="https://rentry.co/pt_rules">
+        <img src="https://img.shields.io/badge/%20%E2%9D%9B%20𝗽𝗼𝗻𝘆𝘁𝗼𝘄𝗻%20%F0%93%88%92%20-C4BEB4?style=flat&labelColor=C4BEB4" alt="ponytown">
+      </a>
+    </td>
+    <td align="center">
+      <img src="https://i.ibb.co/CKR7jXhq/Untitled99-20261130180301.png" width="90"><br>
+      <a href="scrapbook.md">
+        <img src="https://img.shields.io/badge/%20%E2%9D%9B%20𝗮𝗿𝗰𝗵𝗶𝘃𝗲%20%F0%93%88%92%20-813740?style=flat&labelColor=813740" alt="archive">
+      </a>
+    </td>
+    <td align="center">
+      <img src="https://i.ibb.co/Txp0FJ2y/Untitled99-20261130180306.png" width="90"><br>
+      <a href="https://lilsweeterlilbitter.atabook.org/">
+        <img src="https://img.shields.io/badge/%20%E2%9D%9B%20新%20ㅤ𝗯𝗼𝗼𝗸%20%F0%93%88%92%20-C4BEB4?style=flat&labelColor=C4BEB4" alt="atabook">
+      </a>
+    </td>
 
   </tr>
 </table>
-</p>
 
 <p align="center">
  <a href="https://discordapp.com/users/873640105930260490"><kbd>d'cord</kbd></a>   •   <a href="https://rentry.co/lilsweetlilbitter"><kbd>rentry</kbd></a>   •   <a href="https://lilsweeterlilbitter.carrd.co/"><kbd>crrd</kbd></a>   •   <a href="https://lilsweeterlilbitter.straw.page/"><kbd>straw</kkbd </a>
