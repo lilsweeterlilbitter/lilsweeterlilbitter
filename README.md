@@ -20,12 +20,12 @@ $\color{#AED5F6}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝}}$
 </p>
 
 <p align="center">
-<img src="https://i.ibb.co/FL5qbJNH/Untitled102-20261130191004.png" width="300">
+<img src="https://i.ibb.co/7NnH3jSg/Untitled102-20261130193545.png" width="300">
 ‌</p>
 
-![Currently listening to](https://lastfm-profile-readme.vercel.app/api/empress_shell?color=AED5F6&textColor=3A4A88&isRounded=true)
-</details>
 
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31yib2negevdsnokndla6hpplc2i&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=E7F9BD&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+</p>
 <p align="center">
 <table align="center">
   <tr>
