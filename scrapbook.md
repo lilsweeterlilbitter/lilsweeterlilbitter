@@ -185,8 +185,8 @@ $\color{#C5445C}{\textsf{!!\ wip\ !!}}$
 </sub>
 </p>
 <p align="center">
-<img src="https://i.ibb.co/Xfk41Lkn/dg6z3xf-ac383de7-62b7-4a4a-a611-c283dbdcd961.gif" width="60"
-  </p>
+<img src="https://media.tenor.com/Sb0ZkY87ZRsAAAA1/robin-teen-titans.webp" width="200">
+</p>
 <p align="center">
 <sub>
 $\color{#C5445C}{\textsf{all\ the\ elements\ above\ are\ custom-made\ by\ me\ so\ do\ not\ copy\ !!}}$
@@ -209,3 +209,6 @@ $\color{#C5445C}{\textsf{all\ the\ elements\ above\ are\ custom-made\ by\ me\ so
   <img src="https://64.media.tumblr.com/e015026a64ac920dc0d1c8167420377e/06c8f3f7fec6aa6f-19/s250x400/f0f91a3c3a3a191d3580caeade090633222b7640.gifv" width="100">
   <img src="https://64.media.tumblr.com/2a8249f8052d7e1da51f19e2b3bbc7ff/66dbb87d0390004d-bb/s250x400/9fe26d1f2c8836c54a7308e7cb82b2001388099b.gifv" width="100">
 </p>
+<p align="center">
+<img src="https://i.ibb.co/Xfk41Lkn/dg6z3xf-ac383de7-62b7-4a4a-a611-c283dbdcd961.gif" width="60"
+  </p>
