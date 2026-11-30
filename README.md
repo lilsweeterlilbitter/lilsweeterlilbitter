@@ -27,7 +27,7 @@ $\color{#69727D}{\textsf{𝒸𝓊𝓇𝓇ℯ𝓃𝓉𝓁𝓎 𝒷𝓊𝓈𝓎 �
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img
       alt="spotify-github-profile"
-      src="https://spotify-github-profile.kittinanx.com/api/view?uid=31yib2negevdsnokndla6hpplc2i&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=E7F9BD&barcolor_cover=false"
+      src="https://spotify-github-profile.kittinanx.com/api/view?uid=31yib2negevdsnokndla6hpplc2i&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=813740&barcolor_cover=false"
     />
   </a>
   </div>
