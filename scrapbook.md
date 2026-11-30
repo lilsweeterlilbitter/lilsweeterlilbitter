@@ -185,7 +185,7 @@ $\color{#C5445C}{\textsf{!!\ wip\ !!}}$
 </sub>
 </p>
 <p align="center">
-<img src="https://media.tenor.com/Sb0ZkY87ZRsAAAA1/robin-teen-titans.webp" width="200">
+<img src="https://media.tenor.com/g5nD6V4CQn4AAAAi/alucard-castlevania.gif" width="200">
 </p>
 <p align="center">
 <sub>
