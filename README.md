@@ -30,10 +30,11 @@ $\color{#AED5F6}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝}}$
 <table align="center">
   <tr>
     <td align="center">
- <img src="https://i.ibb.co/Rp533tjM/Untitled100-20261130182145.png" width="200">
+ <img src="https://i.ibb.co/Rp533tjM/Untitled100-20261130182145.png" width="250">
   </td>
 <table align="center">
-      <td align="center">
+  <tr>
+    <td align="center">
       <img src="https://i.ibb.co/kVQzshT0/Untitled99-20261130180251.png" width="90"><br>
       <a href="rules.md">
         <img src="https://img.shields.io/badge/%20%E2%9D%9B%20𝗱𝗻𝗶%20/%20𝗯𝘆𝗳%20%F0%93%88%92%20-813740?style=flat&labelColor=813740" alt="rules">
@@ -45,6 +46,8 @@ $\color{#AED5F6}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝}}$
         <img src="https://img.shields.io/badge/%20%E2%9D%9B%20𝗽𝗼𝗻𝘆𝘁𝗼𝘄𝗻%20%F0%93%88%92%20-C4BEB4?style=flat&labelColor=C4BEB4" alt="ponytown">
       </a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <img src="https://i.ibb.co/CKR7jXhq/Untitled99-20261130180301.png" width="90"><br>
       <a href="scrapbook.md">
@@ -57,7 +60,6 @@ $\color{#AED5F6}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝}}$
         <img src="https://img.shields.io/badge/%20%E2%9D%9B%20新%20ㅤ𝗯𝗼𝗼𝗸%20%F0%93%88%92%20-C4BEB4?style=flat&labelColor=C4BEB4" alt="atabook">
       </a>
     </td>
-
   </tr>
 </table>
 
