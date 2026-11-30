@@ -1,4 +1,7 @@
 <p align="center">
+<img src="https://i.ibb.co/Xfk41Lkn/dg6z3xf-ac383de7-62b7-4a4a-a611-c283dbdcd961.gif" width="60">
+</p>
+<p align="center">
 gonna rework this repo again - don't mind the empty image slots (ദ്ദി˙ᗜ˙)
 </p>
 
