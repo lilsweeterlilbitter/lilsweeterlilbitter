@@ -51,13 +51,13 @@ $\color{#AED5F6}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝}}$
     <td align="center">
       <img src="https://i.ibb.co/CKR7jXhq/Untitled99-20261130180301.png" width="90"><br>
       <a href="scrapbook.md">
-        <img src="https://img.shields.io/badge/%20%E2%9D%9B%20𝗮𝗿𝗰𝗵𝗶𝘃𝗲%20%F0%93%88%92%20-813740?style=flat&labelColor=813740" alt="archive">
+        <img src="https://img.shields.io/badge/%20%E2%9D%9B%20𝗮𝗿𝗰𝗵𝗶𝘃𝗲%20%F0%93%88%92%20-C4BEB4?style=flat&labelColor=C4BEB4" alt="archive">
       </a>
     </td>
     <td align="center">
       <img src="https://i.ibb.co/Txp0FJ2y/Untitled99-20261130180306.png" width="90"><br>
       <a href="https://lilsweeterlilbitter.atabook.org/">
-        <img src="https://img.shields.io/badge/%20%E2%9D%9B%20新%20ㅤ𝗯𝗼𝗼𝗸%20%F0%93%88%92%20-C4BEB4?style=flat&labelColor=C4BEB4" alt="atabook">
+        <img src="https://img.shields.io/badge/%20%E2%9D%9B%20新%20ㅤ𝗯𝗼𝗼𝗸%20%F0%93%88%92%20-813740?style=flat&labelColor=813740" alt="atabook">
       </a>
     </td>
   </tr>
