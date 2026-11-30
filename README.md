@@ -7,6 +7,9 @@
 <img src="https://img.shields.io/github/followers/lilsweeterlilbitter?style=flat&label=apples&labelColor=AED5F6&color=3980DF" alt="Profile followers">
 </p>
 <p align="center">
+<img src="https://i.ibb.co/SDcjCfJ3/Untitled101-20261130183602.png" width="350">
+</p>
+<p align="center">
 $\color{#AED5F6}{\textsf{𝚖𝚊𝚛𝚌𝚒𝚎 / 𝚖𝚊𝚛𝚌𝚎}}$  ·  𝚜𝚑𝚎 𝚑𝚎𝚛 $\color{#4FACE5}{\textsf{𝚊𝚗𝚢}}$   ·
 𝚜-𝚊𝚌𝚝𝚒𝚟𝚎   · ‌ $\color{#4FACE5}{\textsf{𝚍𝚌}}$ / 𝚕𝚊𝚍𝚜 / 𝚊𝚗𝚒𝚖𝚎 𝚖𝚊𝚒𝚗𝚕𝚢  ·
 $\color{#AED5F6}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝}}$   
@@ -21,10 +24,6 @@ $\color{#AED5F6}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝}}$
 
 ![Currently listening to](https://lastfm-profile-readme.vercel.app/api/empress_shell?color=AED5F6&textColor=3A4A88&isRounded=true)
 </details>
-
-<p align="center">
-<img src="https://i.ibb.co/gLxHC8N5/Untitled83-20260918173923.png" width="250">
-‌</p>
 
 <p align="center">
 <table align="center">
