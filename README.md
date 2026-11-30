@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-<img src="https://i.ibb.co/SDcjCfJ3/Untitled101-20261130183602.png" width="250">
+<img src="https://i.ibb.co/nM53SP4L/Untitled101-20261130183606.png" width="250">
 </p>
 <p align="center">
 $\color{#AED5F6}{\textsf{𝚖𝚊𝚛𝚌𝚒𝚎 / 𝚖𝚊𝚛𝚌𝚎}}$  ·  𝚜𝚑𝚎 𝚑𝚎𝚛 $\color{#4FACE5}{\textsf{𝚊𝚗𝚢}}$   ·
@@ -16,11 +16,11 @@ $\color{#AED5F6}{\textsf{𝚖𝚊𝚛𝚌𝚒𝚎 / 𝚖𝚊𝚛𝚌𝚎}}$  · 
 $\color{#AED5F6}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝}}$   
 </p>
 <p align="center">
-<img src="https://i.ibb.co/nM53SP4L/Untitled101-20261130183606.png" width="250">
+<img src="https://i.ibb.co/SDcjCfJ3/Untitled101-20261130183602.png" width="250">
 </p>
 
 <p align="center">
-<img src="https://i.ibb.co/RVFHf8R/Untitled54-20260918174953.png" width="350">
+<img src="https://i.ibb.co/FL5qbJNH/Untitled102-20261130191004.png" width="300">
 ‌</p>
 
 ![Currently listening to](https://lastfm-profile-readme.vercel.app/api/empress_shell?color=AED5F6&textColor=3A4A88&isRounded=true)
