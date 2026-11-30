@@ -11,9 +11,9 @@
 <img src="https://i.ibb.co/nM53SP4L/Untitled101-20261130183606.png" width="250">
 </p>
 <p align="center">
-$\color{#AED5F6}{\textsf{𝚖𝚊𝚛𝚌𝚒𝚎 / 𝚖𝚊𝚛𝚌𝚎}}$  ·  𝚜𝚑𝚎 𝚑𝚎𝚛 $\color{#4FACE5}{\textsf{𝚊𝚗𝚢}}$   ·
-𝚜-𝚊𝚌𝚝𝚒𝚟𝚎   · ‌ $\color{#4FACE5}{\textsf{𝚍𝚌}}$ / 𝚕𝚊𝚍𝚜 / 𝚊𝚗𝚒𝚖𝚎 𝚖𝚊𝚒𝚗𝚕𝚢  ·
-$\color{#AED5F6}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝}}$   
+$\color{#C4BEB4}{\textsf{𝚖𝚊𝚛𝚌𝚒𝚎 / 𝚖𝚊𝚛𝚌𝚎}}$  ·  𝚜𝚑𝚎 𝚑𝚎𝚛   ·
+𝚜-𝚊𝚌𝚝𝚒𝚟𝚎   · ‌ $\color{#813740}{\textsf{castlevania}}$ / 𝚕𝚊𝚍𝚜 / dc 𝚖𝚊𝚒𝚗𝚕𝚢  ·
+$\color{#C4BEB4}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝wc}}$   
 </p>
 <p align="center">
 <img src="https://i.ibb.co/SDcjCfJ3/Untitled101-20261130183602.png" width="250">
