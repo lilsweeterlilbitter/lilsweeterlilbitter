@@ -1,4 +1,6 @@
-<img src="https://uploadkon.ir/uploads/7a2519_26Untitled32-20260919154159.png" width="350">
+<p align="center">
+<img src="https://i.ibb.co/0HgL3Vf/Untitled105-20261130215637.png" width="350">
+</p>
 
 <div align="center">
 
@@ -69,10 +71,6 @@ $\color{#AED5F6}{\textsf{▰▱▰▱▰▱▰▱▰▱▰▱▰▱▰▱▰▱�
 <td>
 
 i'm **sensitive** and prone to **anxiety** and sudden **mood swings** • may misread interactions *sometimes* • i might dissociate or get nonverbal if i'm **overwhelmed** • i'm struggling to regulate my feelings so pls **don't take it to heart** if i'm acting differently or become unintentionally rude • if i'm *miscommunicating* or *forget boundaries*, feel free to warn me !!
-‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌<sub>
-friendly reminder:
-i reserve the right to bully batman.
-</sub>
 
 </td>
 </tr>
@@ -81,15 +79,5 @@ i reserve the right to bully batman.
 </div>
 
 <p align="center">
-$\color{#4FACE5}{\textsf{꒰১}}$ <img src="https://uploadkon.ir/uploads/31b619_26Untitled93-20260919154324.png" width="200"> $\color{#4FACE5}{\textsf{໒꒱}}$
-</p>
-<p align="center">
-<sub>
-  "𝑰'𝒎 𝒏𝒐𝒕 𝒕𝒂𝒍𝒌𝒊𝒏𝒈 𝒂𝒃𝒐𝒖𝒕 𝒌𝒊𝒍𝒍𝒊𝒏𝒈 𝑷𝒆𝒏𝒈𝒖𝒊𝒏, 𝒐𝒓 𝑺𝒄𝒂𝒓𝒆𝒄𝒓𝒐𝒘, 𝒐𝒓 𝑫𝒆𝒏𝒕. 𝑰'𝒎 𝒕𝒂𝒍𝒌𝒊𝒏𝒈 𝒂𝒃𝒐𝒖𝒕 𝒉𝒊𝒎. 𝑱𝒖𝒔𝒕 𝒉𝒊𝒎. 𝑨𝒏𝒅 𝒅𝒐𝒊𝒏𝒈 𝒊𝒕 𝒃𝒆𝒄𝒂𝒖𝒔𝒆..."
-</sub>
-</p>
-<p align="center">
-<sub>
-$\color{#AED5F6}{\textsf{"𝒃𝒆𝒄𝒂𝒖𝒔𝒆 𝒉𝒆 𝒕𝒐𝒐𝒌 𝒎𝒆 𝒂𝒘𝒂𝒚 𝒇𝒓𝒐𝒎 𝒚𝒐𝒖."}}$
-</sub>
+<img src="https://i.ibb.co/hRLWvFv2/Untitled99-20261130220236.png" width="200">
 </p>
