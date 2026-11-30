@@ -1,7 +1,4 @@
 <p align="center">
-<img src="https://i.ibb.co/Xfk41Lkn/dg6z3xf-ac383de7-62b7-4a4a-a611-c283dbdcd961.gif" width="60"
-  </p>
-<p align="center">
   <sub>
 gonna rework this repo again - don't mind the empty image slots (ദ്ദി˙ᗜ˙)
   </sub>
@@ -187,8 +184,8 @@ $\color{#C5445C}{\textsf{!!\ wip\ !!}}$
 </sub>
 </p>
 <p align="center">
-<img src="https://media.tenor.com/Sb0ZkY87ZRsAAAA1/robin-teen-titans.webp" width="200">
-</p>
+<img src="https://i.ibb.co/Xfk41Lkn/dg6z3xf-ac383de7-62b7-4a4a-a611-c283dbdcd961.gif" width="60"
+  </p>
 <p align="center">
 <sub>
 $\color{#C5445C}{\textsf{all\ the\ elements\ above\ are\ custom-made\ by\ me\ so\ do\ not\ copy\ !!}}$
