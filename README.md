@@ -17,11 +17,6 @@ $\color{#813740}{\textsf{𝚌𝚊𝚜𝚝𝚕𝚎𝚟𝚊𝚗𝚒𝚊}}$ $\color
 <p align="center">
 <img src="https://i.ibb.co/Xfk41Lkn/dg6z3xf-ac383de7-62b7-4a4a-a611-c283dbdcd961.gif" width="60">
 </p>
-  <p align="center">
-  <sub>
-$\color{#69727D}{\textsf{𝒸𝓊𝓇𝓇ℯ𝓃𝓉𝓁𝓎 𝒷𝓊𝓈𝓎 𝓌𝒾𝓉𝒽 𝒸ℴ𝓁𝓁ℯℊℯ}}$
-</sub>
-</p>
 <p align="center">
 <img src="https://i.ibb.co/SDcjCfJ3/Untitled101-20261130183602.png" width="250">
 </p>
