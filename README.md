@@ -2,9 +2,9 @@
 <img src="https://i.ibb.co/d0byZFnt/Untitled95.png" width="400">
 </p>
 <p align="center">
-<img src="https://hits.sh/github.com/lilsweeterlilbitter.svg?label=bats&extraCount=970&labelColor=813740&color=C4BEB4" alt="Visitor count">
+<img src="https://hits.sh/github.com/lilsweeterlilbitter.svg?label=omens&extraCount=970&labelColor=813740&color=C4BEB4" alt="Visitor count">
 <img src="https://pixelsafari.neocities.org/favicon/object/furniture/light3.gif" width="30">
-<img src="https://img.shields.io/github/followers/lilsweeterlilbitter?style=flat&label=relics&labelColor=813740&color=C4BEB4" alt="Profile followers">
+<img src="https://img.shields.io/github/followers/lilsweeterlilbitter?style=flat&label=bounds&labelColor=813740&color=C4BEB4" alt="Profile followers">
 </p>
 
 <p align="center">
