@@ -11,12 +11,12 @@
 <img src="https://i.ibb.co/nM53SP4L/Untitled101-20261130183606.png" width="250">
 </p>
 <p align="center">
-$\color{#C4BEB4}{\textsf{𝚖𝚊𝚛𝚌𝚒𝚎 / 𝚖𝚊𝚛𝚌𝚎}}$  ·  𝚜𝚑𝚎 𝚑𝚎𝚛   ·   $\color{#C4BEB4}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝𝚠𝚌}}$  ·  
-$\color{#813740}{\textsf{𝚌𝚊𝚜𝚝𝚕𝚎𝚟𝚊𝚗𝚒𝚊}}$ / 𝚕𝚊𝚍𝚜 / dc / $\color{#813740}{\textsf{𝚟𝚑𝚍}}$
+$\color{#C4BEB4}{\textsf{𝚖𝚊𝚛𝚌𝚒𝚎 / 𝚖𝚊𝚛𝚌𝚎}}$  ·  $\color{#69727D}{\textsf{𝚜𝚑𝚎 𝚑𝚎𝚛}}$   ·   $\color{#C4BEB4}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝𝚠𝚌}}$  ·  
+$\color{#813740}{\textsf{𝚌𝚊𝚜𝚝𝚕𝚎𝚟𝚊𝚗𝚒𝚊}}$ $\color{#69727D}{\textsf{/ 𝚕𝚊𝚍𝚜 / dc /}}$ $\color{#813740}{\textsf{𝚟𝚑𝚍}}$
 </p>
   <p align="center">
   <sub>
-𝒸𝓊𝓇𝓇ℯ𝓃𝓉𝓁𝓎 𝒷𝓊𝓈𝓎 𝓌𝒾𝓉𝒽 𝒸ℴ𝓁𝓁ℯℊℯ
+$\color{#69727D}{\textsf{𝒸𝓊𝓇𝓇ℯ𝓃𝓉𝓁𝓎 𝒷𝓊𝓈𝓎 𝓌𝒾𝓉𝒽 𝒸ℴ𝓁𝓁ℯℊℯ}}$
 </sub>
 </p>
 <p align="center">
