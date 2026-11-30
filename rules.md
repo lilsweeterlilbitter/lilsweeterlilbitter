@@ -38,7 +38,7 @@ $\color{#C4BEB4}{\textsf{▰▱▰▱▰▱▰▱▰▱▰▱▰▱▰▱▰▱�
 
 <p align="center">
 <details>
-<summary> ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌content ‌ ‌  <img src="https://pixelsafari.neocities.org/favicon/horror/coffin.gif" width="20"> ‌ ‌ ‌ ‌‌  ‌ ‌warning  </summary>
+<summary> ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌content ‌ ‌  <img src="https://pixelsafari.neocities.org/favicon/object/hobby/bow.gif" width="20"> ‌ ‌ ‌ ‌‌  ‌ ‌warning  </summary>
 <table>
 <tr>
 <td align="center">
