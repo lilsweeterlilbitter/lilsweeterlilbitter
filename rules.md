@@ -6,7 +6,7 @@
 
 <table>
 <tr>
-<th><img src="https://pixelsafari.neocities.org/favicon/object/stationery/mail11.gif" width="20">ㅤ۪ 𝅄ㅤ ꒰ byf ꒱ ⏤ㅤ۪<img src="https://pixelsafari.neocities.org/favicon/object/stationery/pencil7.gif" width="15"></th>
+<th><img src="https://pixelsafari.neocities.org/favicon/object/stationery/mail11.gif" width="30">ㅤ۪ 𝅄ㅤ ꒰ byf ꒱ ⏤ㅤ۪<img src="https://pixelsafari.neocities.org/favicon/object/stationery/pencil7.gif" width="17"></th>
 </tr>
 <tr>
 <td>
@@ -25,7 +25,7 @@ $\color{#C4BEB4}{\textsf{▰▱▰▱▰▱▰▱▰▱▰▱▰▱▰▱▰▱�
 
 <table>
 <tr>
-<th><img src="https://pixelsafari.neocities.org/favicon/object/stationery/mail11.gif" width="20">ㅤ۪ 𝅄ㅤ ꒰ dni ꒱ ⏤ㅤ۪<img src="https://pixelsafari.neocities.org/favicon/object/stationery/pencil7.gif" width="15"></th>
+<th><img src="https://pixelsafari.neocities.org/favicon/object/stationery/mail11.gif" width="30">ㅤ۪ 𝅄ㅤ ꒰ dni ꒱ ⏤ㅤ۪<img src="https://pixelsafari.neocities.org/favicon/object/stationery/pencil7.gif" width="17"></th>
 </tr>
 <tr>
 <td>
@@ -38,7 +38,7 @@ $\color{#C4BEB4}{\textsf{▰▱▰▱▰▱▰▱▰▱▰▱▰▱▰▱▰▱�
 
 <p align="center">
 <details>
-<summary> ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌content ‌ ‌  <img src="https://pixelsafari.neocities.org/favicon/horror/medical/tool5.gif" width="20"> ‌ ‌ ‌ ‌‌  ‌ ‌warning  </summary>
+<summary> ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌content ‌ ‌  <img src="https://pixelsafari.neocities.org/favicon/horror/medical/tool5.gif" width="18"> ‌ ‌ ‌ ‌‌  ‌ ‌warning  </summary>
 <table>
 <tr>
 <td align="center">
@@ -65,7 +65,7 @@ $\color{#C4BEB4}{\textsf{▰▱▰▱▰▱▰▱▰▱▰▱▰▱▰▱▰▱�
 
 <table>
 <tr>
-<th><img src="https://pixelsafari.neocities.org/favicon/object/stationery/mail11.gif" width="20">ㅤ۪ 𝅄ㅤ ꒰ notes ꒱ ⏤ㅤ۪<img src="https://pixelsafari.neocities.org/favicon/object/stationery/pencil7.gif" width="15"></th>
+<th><img src="https://pixelsafari.neocities.org/favicon/object/stationery/mail11.gif" width="30">ㅤ۪ 𝅄ㅤ ꒰ notes ꒱ ⏤ㅤ۪<img src="https://pixelsafari.neocities.org/favicon/object/stationery/pencil7.gif" width="17"></th>
 </tr>
 <tr>
 <td>
