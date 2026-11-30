@@ -11,9 +11,8 @@
 <img src="https://i.ibb.co/nM53SP4L/Untitled101-20261130183606.png" width="250">
 </p>
 <p align="center">
-$\color{#C4BEB4}{\textsf{𝚖𝚊𝚛𝚌𝚒𝚎 / 𝚖𝚊𝚛𝚌𝚎}}$  ·  𝚜𝚑𝚎 𝚑𝚎𝚛   ·
-$\color{#813740}{\textsf{𝚌𝚊𝚜𝚝𝚕𝚎𝚟𝚊𝚗𝚒𝚊}}$ / 𝚕𝚊𝚍𝚜 / dc  ·
-$\color{#C4BEB4}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝𝚠𝚌}}$   
+$\color{#C4BEB4}{\textsf{𝚖𝚊𝚛𝚌𝚒𝚎 / 𝚖𝚊𝚛𝚌𝚎}}$  ·  𝚜𝚑𝚎 𝚑𝚎𝚛   ·   $\color{#C4BEB4}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝𝚠𝚌}}$  ·  
+$\color{#813740}{\textsf{𝚌𝚊𝚜𝚝𝚕𝚎𝚟𝚊𝚗𝚒𝚊}}$ / 𝚕𝚊𝚍𝚜 / dc
 </p>
 <p align="center">
 <img src="https://i.ibb.co/SDcjCfJ3/Untitled101-20261130183602.png" width="250">
@@ -23,7 +22,7 @@ $\color{#C4BEB4}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝𝚠𝚌}}$
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img
       alt="spotify-github-profile"
-      src="https://spotify-github-profile.kittinanx.com/api/view?uid=31yib2negevdsnokndla6hpplc2i&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=E7F9BD&bar_color_cover=false"
+      src="https://spotify-github-profile.kittinanx.com/api/view?uid=31yib2negevdsnokndla6hpplc2i&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=E7F9BD&barcolor_cover=false"
     />
   </a>
   </div>
