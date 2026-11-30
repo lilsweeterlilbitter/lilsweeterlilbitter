@@ -38,15 +38,15 @@ $\color{#C4BEB4}{\textsf{▰▱▰▱▰▱▰▱▰▱▰▱▰▱▰▱▰▱�
 
 <p align="center">
 <details>
-<summary> ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌content ‌ ‌  <img src="https://file.garden/Zy7nsVKnFHAuCMhW/pixels/white%20pixel/w75" width="20"> ‌ ‌ ‌ ‌‌  ‌ ‌warning  </summary>
+<summary> ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌content ‌ ‌  <img src="https://pixelsafari.neocities.org/favicon/horror/coffin.gif" width="20"> ‌ ‌ ‌ ‌‌  ‌ ‌warning  </summary>
 <table>
 <tr>
 <td align="center">
 
-No venting/ranting about serious irl matters or situations $\color{#AAC79D}{\textsf{𖹭 ֶָ֢}}$ 
-No heavy topics such as death, suicide, self-harm, abuse, etc $\color{#AAC79D}{\textsf{𖹭 ֶָ֢}}$ 
-Please do not expect a reaction or supportive response from me. These topics can make me anxious, confused, or overwhelmed $\color{#AAC79D}{\textsf{𖹭 ֶָ֢}}$ 
-I may stop responding, go afk, or leave without notice if a conversation crosses my boundaries $\color{#AAC79D}{\textsf{𖹭 ֶָ֢}}$ 
+No venting/ranting about serious irl matters or situations $\color{#813740}{\textsf{𖹭 ֶָ֢}}$ 
+No heavy topics such as death, suicide, self-harm, abuse, etc $\color{#813740}{\textsf{𖹭 ֶָ֢}}$ 
+Please do not expect a reaction or supportive response from me. These topics can make me anxious, confused, or overwhelmed $\color{#813740}{\textsf{𖹭 ֶָ֢}}$ 
+I may stop responding, go afk, or leave without notice if a conversation crosses my boundaries $\color{#813740}{\textsf{𖹭 ֶָ֢}}$ 
 I am not currently capable of carrying the emotional responsibility that comes with these conversations, and my own mental/emotional state can affect how I respond
 
 
