@@ -12,7 +12,12 @@
 </p>
 <p align="center">
 $\color{#C4BEB4}{\textsf{𝚖𝚊𝚛𝚌𝚒𝚎 / 𝚖𝚊𝚛𝚌𝚎}}$  ·  𝚜𝚑𝚎 𝚑𝚎𝚛   ·   $\color{#C4BEB4}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝𝚠𝚌}}$  ·  
-$\color{#813740}{\textsf{𝚌𝚊𝚜𝚝𝚕𝚎𝚟𝚊𝚗𝚒𝚊}}$ / 𝚕𝚊𝚍𝚜 / dc  ·  𝚕𝚘𝚌𝚊𝚕 $\color{#813740}{\textsf{𝚍𝚑𝚊𝚖𝚙𝚒𝚛}}$ 𝚎𝚗𝚝𝚑𝚞𝚜𝚒𝚊𝚜𝚝
+$\color{#813740}{\textsf{𝚌𝚊𝚜𝚝𝚕𝚎𝚟𝚊𝚗𝚒𝚊}}$ / 𝚕𝚊𝚍𝚜 / dc
+</p>
+  <p align="center">
+  <sub>
+𝒸𝓊𝓇𝓇ℯ𝓃𝓉𝓁𝓎 𝒷𝓊𝓈𝓎 𝓌𝒾𝓉𝒽 𝒸ℴ𝓁𝓁ℯℊℯ
+</sub>
 </p>
 <p align="center">
 <img src="https://i.ibb.co/SDcjCfJ3/Untitled101-20261130183602.png" width="250">
