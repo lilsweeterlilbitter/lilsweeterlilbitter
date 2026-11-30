@@ -1,3 +1,7 @@
+<p align="center">
+gonna rework this repo again - don't mind the empty image slots (ദ്ദി˙ᗜ˙)
+</p>
+
 </p>
 <p align="center">
 $\color{#E35274}{\textsf{𝓝𝓸𝔀 𝓲𝓽 𝓶𝓪𝓴𝓮𝓼 𝓶𝓮 𝓼𝓪𝓭}}$
