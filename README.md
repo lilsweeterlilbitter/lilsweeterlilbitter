@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://i.ibb.co/N4nbdN8/Untitled89-20260919125153.png" width="350">
+<img src="https://i.ibb.co/d0byZFnt/Untitled95.png" width="350">
 </p>
 <p align="center">
 <img src="https://hits.sh/github.com/lilsweeterlilbitter.svg?label=wings&extraCount=970&labelColor=AED5F6&color=3980DF" alt="Visitor count">
