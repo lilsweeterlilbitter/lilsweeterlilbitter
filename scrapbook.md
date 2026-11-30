@@ -210,6 +210,5 @@ $\color{#C5445C}{\textsf{all\ the\ elements\ above\ are\ custom-made\ by\ me\ so
   <img src="https://uploadkon.ir/uploads/58d410_26db50adae41b169cf78d38613ea78f53046cc4591-gifv-1-.gif" width="100">
   <img src="https://64.media.tumblr.com/438981cff4d3aafb2606635db66ea011/309219964b90f7d9-8f/s250x400/107cbb2afb6d1fd5b87fbbbe0f984c9a0e4c3399.gifv" width="100">
   <img src="https://64.media.tumblr.com/e015026a64ac920dc0d1c8167420377e/06c8f3f7fec6aa6f-19/s250x400/f0f91a3c3a3a191d3580caeade090633222b7640.gifv" width="100">
-  <img src="https://64.media.tumblr.com/3226232d4ad9a8fed1eb91924af87e5f/b4efadd60ae6c6cc-5a/s250x400/a89a7b65cba8a5756ab23102913fcb817e8a1682.gifv" width="100">
   <img src="https://64.media.tumblr.com/2a8249f8052d7e1da51f19e2b3bbc7ff/66dbb87d0390004d-bb/s250x400/9fe26d1f2c8836c54a7308e7cb82b2001388099b.gifv" width="100">
 </p>
