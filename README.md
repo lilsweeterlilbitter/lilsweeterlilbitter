@@ -18,6 +18,7 @@ $\color{#AED5F6}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝}}$
 <p align="center">
 <img src="https://i.ibb.co/SDcjCfJ3/Untitled101-20261130183602.png" width="250">
 </p>
+<br>
 <div align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img
