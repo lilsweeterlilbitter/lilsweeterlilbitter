@@ -210,7 +210,7 @@ $\color{#C5445C}{\textsf{all\ the\ elements\ above\ are\ custom-made\ by\ me\ so
   <img src="https://64.media.tumblr.com/2a8249f8052d7e1da51f19e2b3bbc7ff/66dbb87d0390004d-bb/s250x400/9fe26d1f2c8836c54a7308e7cb82b2001388099b.gifv" width="100">
   </p>
 <p align="center">
-<img src="https://i.ibb.co/RkN0dwsZ/Sotn-Arislash.gif" width="60"
+<img src="https://i.ibb.co/RkN0dwsZ/Sotn-Arislash.gif" width="150"
   </p>
 </p>
 <p align="center">
