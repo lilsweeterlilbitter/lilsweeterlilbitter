@@ -12,11 +12,29 @@ $\color{#AED5F6}{\textsf{𝚖𝚊𝚛𝚌𝚒𝚎 / 𝚖𝚊𝚛𝚌𝚎}}$  · 
 $\color{#AED5F6}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝}}$   
 </p>
 
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&size=17&duration=3000&pause=600&color=4FACE5&center=true&multiline=true&width=400&lines=%22It%E2%80%99s+because%E2%80%A6;+I+love+you+a+little+more+than+you+realise.%22)](https://git.io/typing-svg)
+
+<p align="center">
+<img src="https://i.ibb.co/RVFHf8R/Untitled54-20260918174953.png" width="350">
+‌</p>
+
+![Currently listening to](https://lastfm-profile-readme.vercel.app/api/empress_shell?color=AED5F6&textColor=3A4A88&isRounded=true)
+</details>
+
+<p align="center">
+<img src="https://i.ibb.co/gLxHC8N5/Untitled83-20260918173923.png" width="250">
+‌</p>
+
 <p align="center">
 <table align="center">
   <tr>
     <td align="center">
+ <img src="https://i.ibb.co/Rp533tjM/Untitled100-20261130182145.png" width="200">
 
+  </td>
+
+  <td align="center">
   <a href="rules.md">
     <img src="https://img.shields.io/badge/%20%E2%9D%9B%20𝗱𝗻𝗶 / 𝗯𝘆𝗳%20%F0%93%88%92%20-AED5F6?style=flat&labelColor=AED5F6" alt="rules">
   </a> <br>
@@ -37,27 +55,9 @@ $\color{#AED5F6}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝}}$
     <img src="https://img.shields.io/badge/%20%E2%9D%9B%20✖ㅤ𝗶𝗱𝗸 ᶻz%20%F0%93%88%92%20-AED5F6?style=flat&labelColor=AED5F6" alt="shhh">
  </a>
 
-  </td>
-
-  <td align="center">
-      <img src="https://i.ibb.co/8gHK0Bwv/Untitled91-20260919143500.png" width="200">
-    </td>
   </tr>
 </table>
 </p>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&size=17&duration=3000&pause=600&color=4FACE5&center=true&multiline=true&width=400&lines=%22It%E2%80%99s+because%E2%80%A6;+I+love+you+a+little+more+than+you+realise.%22)](https://git.io/typing-svg)
-
-<p align="center">
-<img src="https://i.ibb.co/RVFHf8R/Untitled54-20260918174953.png" width="350">
-‌</p>
-
-![Currently listening to](https://lastfm-profile-readme.vercel.app/api/empress_shell?color=AED5F6&textColor=3A4A88&isRounded=true)
-</details>
-
-<p align="center">
-<img src="https://i.ibb.co/gLxHC8N5/Untitled83-20260918173923.png" width="250">
-‌</p>
 
 <p align="center">
  <a href="https://discordapp.com/users/873640105930260490"><kbd>d'cord</kbd></a>   •   <a href="https://rentry.co/lilsweetlilbitter"><kbd>rentry</kbd></a>   •   <a href="https://lilsweeterlilbitter.carrd.co/"><kbd>crrd</kbd></a>   •   <a href="https://lilsweeterlilbitter.straw.page/"><kbd>straw</kkbd </a>
