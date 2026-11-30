@@ -15,10 +15,10 @@ $\color{#C4BEB4}{\textsf{𝚖𝚊𝚛𝚌𝚒𝚎 / 𝚖𝚊𝚛𝚌𝚎}}$  · 
 $\color{#813740}{\textsf{𝚌𝚊𝚜𝚝𝚕𝚎𝚟𝚊𝚗𝚒𝚊}}$ $\color{#69727D}{\textsf{/ 𝚕𝚊𝚍𝚜 / dc /}}$ $\color{#813740}{\textsf{𝚟𝚑𝚍}}$
 </p>
 <p align="center">
-<img src="https://i.ibb.co/Xfk41Lkn/dg6z3xf-ac383de7-62b7-4a4a-a611-c283dbdcd961.gif" width="60">
+<img src="https://i.ibb.co/SDcjCfJ3/Untitled101-20261130183602.png" width="250">
 </p>
 <p align="center">
-<img src="https://i.ibb.co/SDcjCfJ3/Untitled101-20261130183602.png" width="250">
+<img src="https://i.ibb.co/Xfk41Lkn/dg6z3xf-ac383de7-62b7-4a4a-a611-c283dbdcd961.gif" width="60">
 </p>
 <br>
 <div align="center">
