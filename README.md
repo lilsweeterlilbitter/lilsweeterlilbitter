@@ -12,7 +12,7 @@
 </p>
 <p align="center">
 $\color{#C4BEB4}{\textsf{𝚖𝚊𝚛𝚌𝚒𝚎 / 𝚖𝚊𝚛𝚌𝚎}}$  ·  𝚜𝚑𝚎 𝚑𝚎𝚛   ·
-𝚜-𝚊𝚌𝚝𝚒𝚟𝚎   · ‌ $\color{#813740}{\textsf{𝚌𝚊𝚜𝚝𝚕𝚎𝚟𝚊𝚗𝚒𝚊}}$ / 𝚕𝚊𝚍𝚜 / dc 𝚖𝚊𝚒𝚗𝚕𝚢  ·
+$\color{#813740}{\textsf{𝚌𝚊𝚜𝚝𝚕𝚎𝚟𝚊𝚗𝚒𝚊}}$ / 𝚕𝚊𝚍𝚜 / dc  ·
 $\color{#C4BEB4}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝𝚠𝚌}}$   
 </p>
 <p align="center">
