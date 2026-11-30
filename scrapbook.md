@@ -1,8 +1,9 @@
 <p align="center">
   <sub>
-gonna rework this repo again - don't mind the empty image slots (ദ്ദി˙ᗜ˙)
+gonna rework this repo again - don't mind the empty image slots (ദ്ദി˙ᗜ˙) k, bai
   </sub>
 </p>
+
 
 </p>
 <p align="center">
@@ -25,7 +26,7 @@ $\color{#E35274}{\textsf{𝓕𝓸𝓻 𝓵𝓸𝓿𝓲𝓷𝓰 𝔀𝓱𝓪𝓽 
 <br>
 <div align="center">
 
-<img src="https://uploadkon.ir/uploads/02f214_26InShot-20260805-230820347-ezgif-com-remove-background.gif" width="150" style="vertical-align: middle;">
+<img src="https://i.ibb.co/v4r9PT0n/In-Shot-20260805-230820347-ezgif-com-remove-background.gif" width="150" style="vertical-align: middle;">
 
 <span>
 
