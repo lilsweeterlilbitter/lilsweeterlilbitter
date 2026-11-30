@@ -62,5 +62,5 @@ $\color{#AED5F6}{\textsf{𝚌+𝚑 + 𝚒𝚗𝚝}}$
 <p align="center">
  <a href="https://discordapp.com/users/873640105930260490"><kbd>d'cord</kbd></a>   •   <a href="https://rentry.co/lilsweetlilbitter"><kbd>rentry</kbd></a>   •   <a href="https://lilsweeterlilbitter.carrd.co/"><kbd>crrd</kbd></a>   •   <a href="https://lilsweeterlilbitter.straw.page/"><kbd>straw</kkbd </a>
 <p align="center">
-<img src="https://i.ibb.co/hxxwbzzf/Untitled89-20260919131625.png" width="350">
+<img src="https://i.ibb.co/DHHW9x5L/Untitled96-20261130180331.png" width="350">
 </p>
